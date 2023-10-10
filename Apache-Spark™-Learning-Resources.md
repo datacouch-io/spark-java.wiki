@@ -48,6 +48,10 @@ and visualise with DAG.
   - [**Spark SQL Fundamentals**](./Spark-SQL-Fundamentals)
   - [**Basic dataframe with AWS S3**](./Basic-dataframe-with-AWS-S3)
   - [**DataFrame Transformations**](./DataFrame-Transformations)
-
+  - [**Dataset Typed API**](./Dataset-Typed-API)
+  - [**Splitting Text Data**](./Splitting-Text-Data)
+  - [**Seeing Catalyst at Work**](./Seeing-Catalyst-at-Work)
+  - [**Joins and Broadcast**](./Joins-and-Broadcast)
+  - [**Cost-Based Optimization (CBO)**](./Cost%E2%80%90Based-Optimization-(CBO))
 
 These resources aim to provide you with a comprehensive understanding of Apache Spark™, from its basics to more advanced topics. Feel free to explore each section as you embark on your journey to master Spark. Happy learning!
