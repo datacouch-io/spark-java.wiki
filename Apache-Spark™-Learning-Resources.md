@@ -46,6 +46,7 @@ and visualise with DAG.
 - **Spark SQL**
   - [**Dataframe and Spark SQL**](./Dataframe-and-Spark-SQL)
   - [**Spark SQL Fundamentals**](./Spark-SQL-Fundamentals)
+    - [**Assignment - House Price Problem**](./House-Price-Problem)
   - [**Basic dataframe with AWS S3**](./Basic-dataframe-with-AWS-S3)
   - [**DataFrame Transformations**](./DataFrame-Transformations)
   - [**Dataset Typed API**](./Dataset-Typed-API)
