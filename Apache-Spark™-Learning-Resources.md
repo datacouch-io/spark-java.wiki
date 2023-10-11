@@ -60,6 +60,8 @@ and visualise with DAG.
   - [**Hive with Spark Overview**](./Hive-with-Spark-Overview)
   - [**Integrating Hive and Spark**](./Integrating-Hive-and-Spark)
   - [**SQL Tables and Views**](./SQL-Tables-and-Views)
+  - [**User-Defined Functions**](./User%E2%80%90Defined-Functions)
+  - [**Optimizing and Tuning Spark Applications**](./Optimizing-and-Tuning-Spark-Applications)
 
 
 These resources aim to provide you with a comprehensive understanding of Apache Spark™, from its basics to more advanced topics. Feel free to explore each section as you embark on your journey to master Spark. Happy learning!
