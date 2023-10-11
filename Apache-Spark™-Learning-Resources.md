@@ -51,7 +51,13 @@ and visualise with DAG.
   - [**Dataset Typed API**](./Dataset-Typed-API)
   - [**Splitting Text Data**](./Splitting-Text-Data)
   - [**Seeing Catalyst at Work**](./Seeing-Catalyst-at-Work)
-  - [**Joins and Broadcast**](./Joins-and-Broadcast)
+  - [**Spark Joins**](./Spark-Joins)
+    - [**Assignment ‐ Joins and Broadcast**](./Assignment-%E2%80%90-Joins-and-Broadcast)
   - [**Cost-Based Optimization (CBO)**](./Cost%E2%80%90Based-Optimization-(CBO))
+
+- **Advanced DataFrame**
+  - [**Hive with Spark Overview**](./Hive-with-Spark-Overview)
+  - [**Integrating Hive and Spark**](./Integrating-Hive-and-Spark)
+
 
 These resources aim to provide you with a comprehensive understanding of Apache Spark™, from its basics to more advanced topics. Feel free to explore each section as you embark on your journey to master Spark. Happy learning!
