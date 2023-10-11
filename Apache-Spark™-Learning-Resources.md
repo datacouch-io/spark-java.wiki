@@ -58,6 +58,7 @@ and visualise with DAG.
 - **Advanced DataFrame**
   - [**Hive with Spark Overview**](./Hive-with-Spark-Overview)
   - [**Integrating Hive and Spark**](./Integrating-Hive-and-Spark)
+  - [**SQL Tables and Views**](./SQL-Tables-and-Views)
 
 
 These resources aim to provide you with a comprehensive understanding of Apache Spark™, from its basics to more advanced topics. Feel free to explore each section as you embark on your journey to master Spark. Happy learning!
